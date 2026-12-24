@@ -8,7 +8,8 @@ setup(
     python_requires='>=3.10,<3.13',
     package_dir={'': 'src'},
     packages=find_packages('src'),
-    include_package_data=True,
+    # cpt/ and styles/ are resources, not importable packages.
+    include_package_data=False,
     package_data={'ecat_viz': ['styles/*.mplstyle', 'cpt/*']},
     install_requires=[
         'matplotlib>=3.6,<3.9',

@@ -217,6 +217,20 @@ with PlotStyle("science", legend_fontsize=6):
     ax.legend()
 ```
 
+## Check the installed package
+
+Run this command after installation to confirm that Python can load a bundled
+color palette. It prints the installed module path and the requested palette
+size (15).
+
+```bash
+python -I -c "import ecat_viz as viz; print(viz.__file__); print(viz.get_cmap('cpt:precip3_16lev_change', samples=15).N)"
+```
+
+The standalone source repository also includes a test suite. If your checkout
+contains `tests/`, run `python -m pytest -q tests` with pytest installed.
+Install `.[raster]` to include the optional raster tests.
+
 ## Reading and extending the implementation
 
 
